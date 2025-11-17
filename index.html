@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <script src="java.js"></script>
+ <h1>AREA DE SALUD</h1>
+
+    <section>
+        <h2>1. Clasificación de Presión Arterial</h2>
+        <input id="sis" type="number" placeholder="Sistólica">
+        <input id="dia" type="number" placeholder="Diastólica">
+        <button onclick="clasificarPresion()">Clasificar</button>
+        <p id="res1"></p>
+    </section>
+
+    <section>
+        <h2>2. Registrar Temperatura de Pacientes</h2>
+        <button onclick="registrarTemperaturas()">Registrar</button>
+        <p id="res2"></p>
+    </section>
+
+    <section>
+        <h2>3. Contar Pacientes con Fiebre</h2>
+        <button onclick="contarFiebre()">Iniciar</button>
+        <p id="res3"></p>
+    </section>
+
+    <section>
+        <h2>4. Clasificación TRIAGE</h2>
+        <input id="triage" type="number" placeholder="Código 1-4">
+        <button onclick="clasificarTriage()">Mostrar</button>
+        <p id="res4"></p>
+    </section>
+
+    <section>
+        <h2>5. Repetir Saturaciones SpO</h2>
+        <button onclick="monitorearSpO2()">Iniciar</button>
+        <p id="res5"></p>
+    </section>
+
+</body>
+</html>
